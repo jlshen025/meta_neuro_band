@@ -1,0 +1,38 @@
+{
+  "source": "band-core (MIT, 896kb) tests/airshield.rs, citing an independent Python vector (scheme 3) and zhuowei/Starcruiser-mac (scheme 31)",
+  "scheme3": {
+    "secret": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "challenge": "000102030405060708090a0b0c0d0e0f",
+    "seed": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "key": "5080496832e72e0a4de90f22e7797a3c6277197b4bd29f296bd7142850db1998"
+  },
+  "scheme3_records": {
+    "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "iv": "000102030405060708090a0b0c0d0e0f",
+    "counter": 4294967295,
+    "plaintexts": [
+      "first block.....second block....",
+      "last block......"
+    ],
+    "records": [
+      "40c9f748fb0f0ae8e0018675352ee743a1e58ccd288d25d27f6e72551887e4aad6fc68175e7287a1eee1",
+      "4038cb0decaa0692b900d5962230f8734c8a3de4d262936261f1"
+    ],
+    "relay_between": "810001022a2b2c"
+  },
+  "scheme31": {
+    "secret": "f2f6f1f1a56fb52122ec338ed887338b42b976290253dbd6f48f3cc0b15b2ba8",
+    "rx": {
+      "challenge": "c75051fb3e50142ba10c15a023777c6b",
+      "seed": "4141414141414141414141414141414141414141414141414141414141414141",
+      "key": "d70b81653601bbc46f13c6749324fa2b680af0064592a2c663a0891d7a43875d"
+    },
+    "tx": {
+      "challenge": "30313233343536373839616263646566",
+      "seed": "c58e0f4bf291a0b2f50a40955b0bd53c9c7fd5a9f5fdbf7b14272efed585ca14",
+      "key": "2f72596312c1120bf869dd69b0c6b4aa6cc05981723a45a4bb294343a11793cc",
+      "record_counter": 3129838464,
+      "record": "40f4d00bc5a22d9ecd0055ff7a63ea6ac9f1723721ffa9d7f4a7"
+    }
+  }
+}

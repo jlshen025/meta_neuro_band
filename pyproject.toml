@@ -1,0 +1,22 @@
+[project]
+name = "meta_emg"
+version = "0.0.1"
+description = "Reads Meta Neural Band (sEMG) recordings for analysis and training."
+requires-python = ">=3.11"
+dependencies = ["numpy>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/meta_emg"]
+
+[tool.uv]
+cache-dir = ".uv_cache"
